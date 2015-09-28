@@ -4,8 +4,8 @@ Under Hardly.Library.Sql is
 
 
 ** Installing MySql **
-Open Solution Explorer
-Select Hardly.Library.Sql
+ - Open Solution Explorer
+- Select Hardly.Library.Sql
 Right click references -> Manage NuGet packages
 Install MySql.Data
 
