@@ -19,6 +19,12 @@ Use this to create your tables in MySql.
 
 Edit this as appropriate for your MySql connection.  Put a copy in the bin directory of your main application (e.g. TwitchChatBotConsole\TwitchChatBotConsole\bin\Debug\UidAndPwd.txt).
 
+Server=10.0.1.9;Database=sobercode;Uid=soberCode;Pwd=password;
+ - Server=your server ip (likely 127.0.0.1)
+ - Database=the name of the schema you created (anything is fine)
+ - Uid=the user you log into Sql with (I recommend you don't use root, but that would work)
+ - Pwd=user's password
+
 **Data Requirements**
 In order to start the Twitch bot, you must at least have entries in the following tables... in the following order:
  - twitch_users: 1 row... Add your bot and channel (could be the same). (ID must == Twitch API ID.. see https://api.twitch.tv/kraken/users/hardlysober)
