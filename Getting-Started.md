@@ -3,7 +3,7 @@ Under Hardly.Library.Sql is
  - SAMPLE_Place_in_bin_dir-UidAndPwd.txt
 
 
-** Installing MySql **
+**Installing MySql**
  - Open Solution Explorer
  - Select Hardly.Library.Sql
  - Right click references -> Manage NuGet packages
