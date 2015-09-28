@@ -13,7 +13,10 @@ Under Hardly.Library.Sql is
 
 Use this to create your tables in MySql.
 
-
+ - Open MySql Workbench
+ - Create a new schema
+ - Double click that schema (turn bold)
+ - Open new Sql, paste contents and run.
 
 **SAMPLE_Place_in_bin_dir-UidAndPwd.txt**
 
