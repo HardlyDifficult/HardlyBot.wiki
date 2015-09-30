@@ -1,8 +1,3 @@
-Under Hardly.Library.Sql is
- - DBSchema.txt
- - SAMPLE_Place_in_bin_dir-UidAndPwd.txt
-
-
 **Installing MySql**
  - Open Solution Explorer
  - Select Hardly.Library.Sql
@@ -29,10 +24,4 @@ Server=10.0.1.9;Database=sobercode;Uid=soberCode;Pwd=password;
  - Pwd=user's password
 
 **Data Requirements**
-In order to start the Twitch bot, you must at least have entries in the following tables... in the following order:
- - twitch_users: 1 row... Add your bot and channel (could be the same). (ID must == Twitch API ID.. see https://api.twitch.tv/kraken/users/hardlysober)
- - twitch_bots: 1 row... Add your bot.  Get the oauth password here: https://twitchapps.com/tmi/
- - twitch_channel: 1 row... Add your channel.
- - twitch_channel_point_scale (not sure if it'll crash without this..): 1+ rows... Add at least one unit type, I think value == 1 has to be defined...
- - twitch_connection: 1 row... Add bot+channel.
-
+In order to start the Twitch bot, you must at least have entries in a few tables.  See Hardly.Library.Sql\PreBuild_DataPopulation_Tables.txt
